@@ -1,15 +1,20 @@
 ﻿<!DOCTYPE html>
 <html lang="ko">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>이충민 | 백엔드 개발자 포트폴리오</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
+  <div class="noise"></div>
   <div class="page">
     <header class="top" id="top">
       <div class="brand">
@@ -19,8 +24,8 @@
       <nav class="nav" id="nav">
         <a href="#about">소개</a>
         <a href="#skills">역량</a>
-        <a href="#portfolio">프로젝트</a>
-        <a href="#experience">경력</a>
+        <a href="#experience">실무 경력</a>
+        <a href="#projects">프로젝트</a>
         <a href="#education">학력/자격</a>
         <a href="#contact">연락처</a>
       </nav>
@@ -38,7 +43,8 @@
         <div class="hero-copy">
           <div class="pill">총 경력 4년 7개월</div>
           <h1><span class="accent">이충민</span> · Java/Spring 백엔드 개발자</h1>
-          <p class="lede">데이터 처리와 성능 최적화에 강점을 가진 백엔드 개발자입니다. 빠르게 변하는 환경에서 AWS와 RDBMS를 기반으로 안정적인 서비스 운영과 품질 개선을 경험했습니다.</p>
+          <p class="lede">데이터 처리와 성능 최적화에 강점을 가진 백엔드 개발자입니다. 빠르게 변하는 환경에서 AWS와 RDBMS를 기반으로 안정적인 서비스 운영과 품질 개선을 경험했습니다.
+          </p>
           <div class="hero-actions">
             <a class="btn" href="#contact">연락하기</a>
             <a class="btn ghost" href="#portfolio">프로젝트 보기</a>
@@ -86,87 +92,73 @@
         </div>
       </section>
 
-      <section class="section" id="portfolio">
-        <div class="section-header">
-          <div class="pill soft">프로젝트</div>
-          <h2>비즈니스 임팩트를 만든 <span class="accent">주요 작업</span></h2>
-          <p>실제 운영 환경에서 성능을 개선하고 운영 비용을 줄였던 프로젝트를 선별했습니다.</p>
-          <a class="btn" href="#experience">경력 자세히 보기</a>
-        </div>
-        <div class="card-grid gallery">
-          <article class="shot">
-            <div class="shot-media gradient-one"></div>
-            <div class="shot-meta">
-              <h3>배터리 업무 시스템</h3>
-              <p>엑셀 업로드/다운로드 고도화(Batch Insert, 비동기 병렬), 쿼리·인덱스 튜닝으로 주요 화면 응답을 10초→1초 이하로 단축.</p>
-            </div>
-          </article>
-          <article class="shot">
-            <div class="shot-media gradient-two"></div>
-            <div class="shot-meta">
-              <h3>기업 정보 확인 사이트</h3>
-              <p>이미지 최적화와 캐시 적용으로 용량 60% 절감, Selenium 수집 자동화로 업무 시간 80% 단축, AWS 기반 고가용성 구성.</p>
-            </div>
-          </article>
-          <!-- <article class="shot">
-            <div class="shot-media gradient-three"></div>
-            <div class="shot-meta">
-              <h3>통계 배치/대시보드</h3>
-              <p>사전 집계 배치 스케줄링 설계로 특정 통계 조회 속도 3초→0.5초, 오류 감시·로그 백업 정비.</p>
-            </div>
-          </article> -->
-          <article class="shot">
-            <div class="shot-media gradient-four"></div>
-            <div class="shot-meta">
-              <h3>지역 난방사 내부 시스템</h3>
-              <p>사내 업무 시스템 신규 기능과 유지보수, SQL 튜닝으로 주요 조회 화면 성능 최대 40% 개선.</p>
-            </div>
-          </article>
-        </div>
-      </section>
-
       <section class="section testimonials" id="experience">
         <div class="section-header">
-          <div class="pill soft">경력</div>
+          <div class="pill soft">실무 경력</div>
           <h2>실무에서 쌓은 <span class="accent">성과</span></h2>
           <p>데이터 처리, 성능 최적화, 안정적 운영에 집중하며 팀과 함께 결과를 만들어왔습니다.</p>
         </div>
         <div class="card-grid duo">
           <article class="card review">
-            <div class="name">삼성 sdi 백오피스/배터리 프로그램 (2023.03 ~ 2025.04)</div>
-            <div class="role">Java, Spring, PostgreSQL, Oracle, HBase, jQuery</div>
+            <div class="name">오렌지아이 (2023.03 ~ 2025.04)</div>
+            <div class="role">역할 : 솔루션 백엔드 개발 및 성능 고도화 운영</div>
+            <div class="role">Tech Stack: Java, Spring, Spring Batch, MyBatis, PostgreSQL, Oracle, JSP/Thymeleaf</div>
             <ul>
-              <li>쿼리 튜닝과 인덱스 개선으로 주요 조회 응답을 10초대 → 1초 이내로 단축.</li>
-              <li>배터리 데이터 엑셀 업로드·다운로드 기능 고도화(Batch Insert, 비동기 병렬)로 처리 속도 대폭 개선.</li>
-              <li>사전 집계 기반 통계 배치 설계로 특정 통계 조회를 3초 → 0.5초 수준으로 최적화.</li>
-              <li>이미지 업로드, 배치 계산, 백업·모니터링 등 운영 안정성 확보와 기능 추가/유지보수 담당.</li>
+              <li><strong>대용량 데이터 처리 아키텍처 개선</strong>: Batch 및 병렬 처리 구조로 재설계하여 업로드 실패율 '0' 달성 및 반영 리드타임 1시간 이상 단축.</li>
+              <li><strong>통계 조회 성능 최적화 (3s → 500ms)</strong>: 실시간 집계에서 사전 집계 및 배치 스케줄링 구조로 변경하여 응답 속도 83% 개선 및 피크 타임 DB
+                부하 70% 감소.</li>
+              <li><strong>시스템 안정성 및 리소스 효율화</strong>: 레거시 의존성 제거 리팩토링 및 쿼리 튜닝을 통해 피크 타임 CPU 사용률 30% 감소, 커넥션 대기 시간 60%
+                단축.</li>
             </ul>
           </article>
           <article class="card review">
-            <div class="name">기업 정보 확인 서비스 (2021 ~ 2022)</div>
-            <div class="role">PHP, JavaScript, MySQL, AWS</div>
+            <div class="name">파인드컴 (2020.10 ~ 2021.12)</div>
+            <div class="role">역할 : 풀스택 개발 및 AWS 인프라 구축/운영</div>
+            <div class="role">Tech Stack: PHP, Javascript, MySQL, AWS</div>
             <ul>
-              <li>이미지 최적화와 캐시 적용으로 평균 파일 용량 60% 절감, 페이지 로딩 속도 개선.</li>
-              <li>AWS EC2·S3·RDS·ELB 기반 고가용성 인프라 구성으로 트래픽 대응력 향상.</li>
-              <li>Selenium 기반 데이터 수집 자동화로 업무 소요 시간 80% 단축.</li>
-              <li>기업 정보·키워드 중심 데이터 서비스 화면을 재설계·개발.</li>
+              <li><strong>인프라 이중화 및 성능 개선</strong>: AWS ELB 기반 서버 이중화로 가용성 99.9% 확보 및 TPS 3배 향상 (TTA 인증 획득).</li>
+              <li><strong>이미지 캐싱 전략</strong> 도입으로 네트워크 트래픽 비용 및 파일 전송량 60% 절감.</li>
+              <li><strong>데이터 수집 자동화</strong>: Selenium 기반 크롤링 프로세스 도입으로 월간 데이터 수집 시간 89% 단축.</li>
             </ul>
           </article>
           <article class="card review">
-            <div class="name">난방사 내부 시스템 (2017.01 ~ 2018.02)</div>
-            <div class="role">Java, MySQL, Spring, MiPlatform</div>
+            <div class="name">알엘케이 (2017.01 ~ 2018.02)</div>
+            <div class="role">역할 : 백엔드 유지보수 및 DB 튜닝</div>
+            <div class="role">Tech Stack: Java, Spring Framework, JSP, Oracle, JavaScript</div>
             <ul>
-              <li>내부 시스템 유지보수와 신규 기능 개발, 안정적 서비스 제공.</li>
-              <li>SQL 튜닝 및 인덱스 최적화로 주요 조회 화면 성능 최대 40% 개선.</li>
-              <li>요구사항 분석 후 설계·개발·배포까지 전 주기를 경험.</li>
+              <li><strong>DB 튜닝</strong>: 카디널리티 기반 인덱스 재설계 및 Full Scan 제거로 핵심 화면 응답 40% 개선.</li>
+              <li><strong>안정성 확보</strong>: 쿼리 최적화를 통해 피크 타임 DB 부하 감소 및 서비스 지연 해소.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-header">
+          <div class="pill soft">프리랜서 및 사이드 프로젝트</div>
+          <h2>경험을 확장한 <span class="accent">다양한 시도</span></h2>
+          <p>프리랜서 활동과 개인 프로젝트를 통해 기술 스택을 넓히고 새로운 가치를 만들었습니다.</p>
+        </div>
+        <div class="card-grid duo">
+          <article class="card review">
+            <div class="name">아크넥스 - 마케팅 SaaS AI 서비스 MVP 구축 (2025.12, 프리랜서)</div>
+            <div class="role">역할 : 프론트엔드 개발 및 AI 서비스 구축</div>
+            <div class="role">Tech Stack: Next.js 14, ChatGPT/DALL-E API, Figma, TypeScript, Vercel</div>
+            <ul>
+              <li>Figma → Next.js 변환: 30페이지 디자인을 컴포넌트 구조화 및 재사용 단위로 분리해 UI 일관성 확보.</li>
+              <li>라우팅 성능 개선: 페이지 전환 지연 분석 후 라우팅/렌더링 병목 최적화로 체감 속도 40% 향상.</li>
+              <li>AI 이미지 파이프라인: ChatGPT 이미지 생성 API + 페르소나 기반 프롬프트로 서비스 전용 이미지 자동 생성 시스템 구축.</li>
             </ul>
           </article>
           <article class="card review">
-            <div class="name">기타 경험</div>
-            <div class="role">프리랜서/사이드 프로젝트</div>
+            <div class="name">이커머스 프로젝트 (2025.10, 개인 프로젝트)</div>
+            <div class="role">Tech Stack: Java 17, Spring Boot 3.5.6, MariaDB, Spring JPA, Security, Redis, Spring AI,
+              Docker, React</div>
             <ul>
-              <li>초급·중급 아카데미 수료 및 사이드 웹사이트 6개 개발 경험.</li>
-              <li>독서 스터디와 디자인 패턴 스터디로 코드 품질·리팩터링 역량 향상.</li>
+              <li>Spring Boot 3.5.6 + Java 17 기반 백엔드 아키텍처 설계 및 JWT + Spring Security 통합 인증/인가 구현.</li>
+              <li>Spring AI + GPT-4o-mini 연동하여 AI 상품 추천 기능 구현 (추천 응답 3~5초 → 52ms 캐싱).</li>
+              <li>Redis + Redisson 기반 분산락으로 재고 동시성 문제 해결 → 재고 음수 차감 및 쿠폰 중복 발급 구조적 차단.</li>
+              <li>AI 도구를 활용해 React + TypeScript 기반 UI를 빠르게 구축하며 장바구니·결제·상품 필터링 등 핵심 흐름 구현.</li>
             </ul>
           </article>
         </div>
@@ -180,6 +172,17 @@
         </div>
         <div class="card-grid duo">
           <article class="card">
+            <h3>심화 교육 과정</h3>
+            <ul>
+              <li><strong>포큐아카데미 객체지향 수업</strong> (2025.04 ~ 2025.08)<br>
+                - OOP 원칙(SOLID) 및 캡슐화, 다형성 실습 (11개 프로젝트 수행).</li>
+              <li><strong>디비안 SQL 튜닝 입문</strong> (2025.04 ~ 2025.05)<br>
+                - 실행 계획 분석 및 인덱스 최적화. 쿼리 응답 속도 90% 개선.</li>
+              <li><strong>항해플러스 백엔드</strong> (2024.12 ~ 2025.03)<br>
+                - TDD, 클린 아키텍처, 대용량 트래픽 처리 및 Redis 캐싱 적용.</li>
+            </ul>
+          </article>
+          <article class="card">
             <h3>학력</h3>
             <ul>
               <li>한국방송통신대학교 (컴퓨터공학과, 2023.02 ~ 2025.02)</li>
@@ -191,7 +194,6 @@
               <li>SQL개발자(SQLD) · 2023.04</li>
               <li>정보처리기사 · 2019.11</li>
               <li>네트워크관리사 2급 · 2015.03</li>
-              <li>GTQ 포토샵 1급 · 2016.03</li>
               <li>서울 하드웨어 해커톤 우수상 · 2020.01</li>
             </ul>
           </article>
@@ -206,17 +208,30 @@
         </div>
         <div class="contact-grid">
           <div class="contact-info">
-            <div class="info-row"><span class="info-icon">☎</span><div><div class="label">전화</div><a href="tel:01000006317">010-****-6317</a></div></div>
-            <div class="info-row"><span class="info-icon">✉</span><div><div class="label">이메일</div><a href="mailto:dlc****@naver.com">dlc****@naver.com</a></div></div>
-            <div class="info-row"><span class="info-icon">📍</span><div><div class="label">주소</div><span>경기도 ***</span></div></div>
-  
+            <div class="info-row"><span class="info-icon">☎</span>
+              <div>
+                <div class="label">전화</div><a href="tel:01000006317">010-2823-6317</a>
+              </div>
+            </div>
+            <div class="info-row"><span class="info-icon">✉</span>
+              <div>
+                <div class="label">이메일</div><a href="mailto:dlcndals2005@naver.com">dlcndals2005@naver.com</a>
+              </div>
+            </div>
+            <div class="info-row"><span class="info-icon">📍</span>
+              <div>
+                <div class="label">주소</div><span>경기도 ***</span>
+              </div>
+            </div>
+
           </div>
           <form class="contact-form">
             <div class="field"><label>성함</label><input type="text" placeholder="이름을 입력하세요" required></div>
             <div class="field"><label>이메일</label><input type="email" placeholder="name@email.com" required></div>
             <div class="field"><label>전화번호</label><input type="tel" placeholder="010-0000-0000"></div>
             <div class="field"><label>예상 예산</label><input type="text" placeholder="₩ 예산 또는 범위"></div>
-            <div class="field full"><label>문의 내용</label><textarea rows="3" placeholder="프로젝트나 협업 아이디어를 남겨주세요"></textarea></div>
+            <div class="field full"><label>문의 내용</label><textarea rows="3"
+                placeholder="프로젝트나 협업 아이디어를 남겨주세요"></textarea></div>
             <button class="btn" type="submit">문의 보내기</button>
           </form>
         </div>
@@ -230,4 +245,5 @@
   </div>
   <script src="script.js"></script>
 </body>
+
 </html>

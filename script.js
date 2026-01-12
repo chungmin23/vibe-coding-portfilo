@@ -1,31 +1,56 @@
-const burger = document.getElementById('"'"'burger'"'"');
-const nav = document.getElementById('"'"'nav'"'"');
-const links = document.querySelectorAll('"'"'a[href^="#"]'"'"');
+document.addEventListener('DOMContentLoaded', () => {
+  // Intersection Observer for scroll animations
+  const observerOptions = {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+  };
 
-if (burger) {
-  burger.addEventListener('"'"'click'"'"', () => {
-    burger.classList.toggle('"'"'open'"'"');
-    nav.classList.toggle('"'"'open'"'"');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, observerOptions);
+
+  document.querySelectorAll('section').forEach(section => {
+    observer.observe(section);
   });
-}
 
-links.forEach((link) => {
-  link.addEventListener('"'"'click'"'"', (e) => {
-    const target = document.querySelector(link.getAttribute('"'"'href'"'"'));
-    if (target) {
+  // Smooth scroll for nav links
+  document.querySelectorAll('.nav a').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
       e.preventDefault();
-      target.scrollIntoView({ behavior: '"'"'smooth'"'"' });
-      nav.classList.remove('"'"'open'"'"');
-      burger.classList.remove('"'"'open'"'"');
-    }
+      const targetId = this.getAttribute('href');
+      const targetElement = document.querySelector(targetId);
+      
+      if (targetElement) {
+        window.scrollTo({
+          top: targetElement.offsetTop - 80,
+          behavior: 'smooth'
+        });
+      }
+    });
   });
-});
 
-const topBar = document.getElementById('"'"'top'"'"');
-window.addEventListener('"'"'scroll'"'"', () => {
-  if (window.scrollY > 20) {
-    topBar.classList.add('"'"'scrolled'"'"');
-  } else {
-    topBar.classList.remove('"'"'scrolled'"'"');
-  }
+  // Parallax effect for cards
+  document.querySelectorAll('.card').forEach(card => {
+    card.addEventListener('mousemove', (e) => {
+      const rect = card.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      
+      const centerX = rect.width / 2;
+      const centerY = rect.height / 2;
+      
+      const rotateX = (y - centerY) / 20;
+      const rotateY = (centerX - x) / 20;
+      
+      card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-8px) scale(1.02)`;
+    });
+    
+    card.addEventListener('mouseleave', () => {
+      card.style.transform = `perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0) scale(1)`;
+    });
+  });
 });
